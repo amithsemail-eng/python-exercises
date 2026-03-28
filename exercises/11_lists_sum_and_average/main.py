@@ -1,7 +1,13 @@
 def sum_list(nums: list[float]) -> float:
     """Return the sum of nums."""
-    raise NotImplementedError
+
+    total = 0
+
+    for num in nums:
+        total = num + total
+    return total
+
 
 def average_list(nums: list[float]) -> float:
     """Return the average of nums."""
-    raise NotImplementedError
+    return sum(nums) / len(nums)

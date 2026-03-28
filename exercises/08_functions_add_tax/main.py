@@ -1,3 +1,2 @@
 def add_tax(price: float, tax_rate: float) -> float:
-    """Return price after applying tax_rate."""
-    raise NotImplementedError
+    return round(price * (1 + tax_rate), 1)

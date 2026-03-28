@@ -1,3 +1,6 @@
 def is_palindrome(s: str) -> bool:
     """Return True if s is a palindrome."""
-    raise NotImplementedError
+    if s == "".join(reversed(s)):
+        return True
+
+    return False
